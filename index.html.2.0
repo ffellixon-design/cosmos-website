@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COSMOS | Explore the Universe</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #050816;
+    color: white;
+    overflow-x: hidden;
+}
+
+header {
+    min-height: 100vh;
+    background:
+    linear-gradient(rgba(5,8,22,.55), rgba(5,8,22,.95)),
+    url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2000&q=90');
+    background-size: cover;
+    background-position: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: rgba(5,8,22,.5);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #a78bfa;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 90px);
+    letter-spacing: 5px;
+    text-shadow: 0 0 30px #8b5cf6;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #cbd5e1;
+    margin: 20px 0 35px;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.btn {
+    padding: 15px 35px;
+    border-radius: 30px;
+    background: linear-gradient(90deg,#7c3aed,#2563eb);
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #8b5cf6;
+}
+
+section {
+    padding: 90px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #c4b5fd;
+}
+
+.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 50px;
+}
+
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.9;
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #111a32;
+    border: 1px solid #27345a;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 35px #7c3aed33;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin-bottom: 12px;
+    font-size: 23px;
+}
+
+.card p {
+    color: #aab5cc;
+    line-height: 1.7;
+}
+
+.fact {
+    background: linear-gradient(120deg,#241052,#101d40);
+    text-align: center;
+    border-radius: 25px;
+    padding: 55px 25px;
+    margin-top: 20px;
+}
+
+.fact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.fact p {
+    color: #ddd6fe;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.fact button {
+    margin-top: 25px;
+    border: none;
+    cursor: pointer;
+    padding: 13px 28px;
+    border-radius: 25px;
+    color: white;
+    background: #7c3aed;
+    font-size: 16px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #080d1c;
+    color: #64748b;
+}
+
+@media(max-width:700px) {
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        letter-spacing: 2px;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+    <nav>
+        <div class="logo">✦ COSMOS</div>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#planets">Planets</a>
+            <a href="#facts">Facts</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>EXPLORE THE UNIVERSE</h1>
+        <p>
+            Discover the mysteries of space, explore distant planets,
+            and learn about the incredible wonders of our universe.
+        </p>
+        <a href="#about" class="btn">START EXPLORING</a>
+    </div>
+</header>
+
+<section id="about">
+    <h2 class="section-title">About Astronomy</h2>
+    <p class="subtitle">The science of everything beyond Earth</p>
+
+    <div class="about">
+        Astronomy is the scientific study of celestial objects,
+        space, and the universe as a whole. From tiny asteroids
+        to enormous galaxies, astronomy helps us understand
+        how the universe works and how it began.
+
+        <br><br>
+
+        Scientists use powerful telescopes, satellites, and
+        spacecraft to explore the mysteries of the cosmos.
+        Every discovery brings us closer to understanding
+        our place in the universe.
+    </div>
+</section>
+
+<section id="planets">
+    <h2 class="section-title">The Solar System</h2>
+    <p class="subtitle">Meet the fascinating worlds around our Sun</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=600" alt="Mercury">
+            <div class="card-content">
+                <h3>Mercury</h3>
+                <p>The smallest planet in our Solar System and the closest to the Sun. Its surface is covered with craters.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1614732484003-ef9881555dc3?w=600" alt="Venus">
+            <div class="card-content">
+                <h3>Venus</h3>
+                <p>The hottest planet in our Solar System, with a thick atmosphere full of carbon dioxide.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=600" alt="Earth">
+            <div class="card-content">
+                <h3>Earth</h3>
+                <p>Our home planet. The only world currently known to support life, with liquid water on its surface.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=600" alt="Mars">
+            <div class="card-content">
+                <h3>Mars</h3>
+                <p>The Red Planet. Scientists explore Mars to discover whether life may have existed there in the past.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1630839437035-dac17da580d0?w=600" alt="Jupiter">
+            <div class="card-content">
+                <h3>Jupiter</h3>
+                <p>The largest planet in our Solar System, famous for its enormous Great Red Spot storm.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1614732484003-ef9881555dc3?w=600" alt="Saturn">
+            <div class="card-content">
+                <h3>Saturn</h3>
+                <p>A gas giant famous for its spectacular rings made of ice and rocky particles.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">The Deep Universe</h2>
+    <p class="subtitle">There is much more beyond our Solar System</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=600" alt="Galaxy">
+            <div class="card-content">
+                <h3>Galaxies</h3>
+                <p>Enormous systems of stars, gas, dust, and dark matter held together by gravity.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?w=600" alt="Nebula">
+            <div class="card-content">
+                <h3>Nebulas</h3>
+                <p>Huge clouds of gas and dust where new stars can form and old stars can leave their remains.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=600" alt="Black hole">
+            <div class="card-content">
+                <h3>Black Holes</h3>
+                <p>Regions of spacetime with gravity so strong that nothing, not even light, can escape from within the event horizon.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="facts">
+    <h2 class="section-title">Space Facts</h2>
+    <p class="subtitle">Test your curiosity about the universe</p>
+
+    <div class="fact">
+        <h2>🌌 Did You Know?</h2>
+        <p id="factText">
+            There are more stars in the observable universe
+            than grains of sand on all Earth's beaches.
+        </p>
+        <button onclick="newFact()">Discover Another Fact ✨</button>
+    </div>
+</section>
+
+<footer>
+    <p>✦ COSMOS — Explore Beyond the Stars ✦</p>
+    <p style="margin-top:10px;">Made with passion for astronomy | 2026</p>
+</footer>
+
+<script>
+const facts = [
+    "A day on Venus is longer than its year.",
+    "Jupiter has the shortest day of all the planets.",
+    "The Sun contains about 99.86% of the Solar System's mass.",
+    "Saturn is less dense than water.",
+    "Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.",
+    "The Milky Way galaxy is home to billions of stars.",
+    "Footprints left by astronauts on the Moon can last for millions of years.",
+    "Neutron stars are among the densest objects in the universe.",
+    "The observable universe is approximately 93 billion light-years across."
+];
+
+function newFact() {
+    const random = Math.floor(Math.random() * facts.length);
+    document.getElementById("factText").textContent = facts[random];
+}
+</script>
+
+</body>
+</html>
